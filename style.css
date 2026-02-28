@@ -1,0 +1,83 @@
+header{
+	display: flex;
+	border: solid;
+	border-radius: 15px;
+	
+}
+
+.lien {
+	margin: 30px;
+	gap: 20px;
+	text-align: center;
+	display: block;
+}
+
+a{
+	text-decoration: none;
+	margin: 50px;
+	color: black;
+}
+
+.corps{
+	
+	align-items: center;
+	
+	text-align: center;
+	
+}
+
+
+
+.image img{
+	width: 250px;
+}
+
+.image{
+	border: 1px solid blue;
+	border-radius:15px;
+	margin: 10px;
+	margin-left: 40px;
+	text-align: center;
+}
+
+footer{
+	text-align: center;
+	background-color: yellow;
+}
+
+.sercice{
+	text-align: center;
+}
+
+.contact{
+	text-align: center;
+	border: 1px solid yellow;
+	width: 300px;
+	margin-left: 38%;
+}
+
+
+.formulaire{
+	
+	padding: 15px;
+}
+.contact button{
+	padding: 15px;
+	align-items: center;
+}
+
+
+	
+	
+h1 {
+	text-align: center;
+}
+
+.corps image  img{
+	align-items: center;
+	
+}
+
+.body{
+	align-items: center;
+}

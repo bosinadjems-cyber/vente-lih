@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <title>BOUTIQUE EN LIGNE</title>
+</head>
+
+<body>
+
+<header>
+    <h1>Bienvenue dans notre boutique</h1>
+    <div class="lien"> 
+        <a href="index.html">Accueil</a>
+        <a href="shop.html">Galerie</a>
+        <a href="apropos.html">À propos</a>
+        <a href="caisse.html">Caisse</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</header>
+
+<form class="contact" method="post" id="caisseForm"> 
+
+    <div class="formulaire">
+        <label for="operateur">Nom de l'opérateur</label><br>
+        <input type="text" id="operateur" name="operateur" placeholder="Entrez votre nom" required>
+    </div>
+
+    <div class="formulaire">
+        <label for="pays">Pays</label><br>
+        <input type="text" id="pays" name="pays" placeholder="Entrez votre pays" required>
+    </div>
+
+    <div class="formulaire">
+        <label for="objet">Objet</label><br>
+        <input type="text" id="objet" name="objet" placeholder="Entrez l'objet" required>
+    </div>
+
+    <div class="formulaire">
+        <label for="numero">Numéro</label><br>
+        <input type="tel" id="numero" name="numero" placeholder="Entrez votre numéro" required>
+    </div>
+
+    <div class="formulaire">
+        <label for="montant">Montant</label><br>
+        <input type="number" id="montant" name="montant" placeholder="Entrez le montant" min="0" required>
+    </div>
+
+    <div class="formulaire">
+        <button type="submit">COMMANDER</button>
+    </div>
+
+</form>
+
+<script>
+    document.getElementById("caisseForm").addEventListener("submit", function(event){
+        event.preventDefault();
+
+        alert("Commande effectuée avec succès !");
+    });
+</script>
+
+</body>
+</html>
